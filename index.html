@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#efebe1">
+<meta name="description" content="Открытка ко Дню матери. Путешествие по вышитой нити.">
+<title>Нить к тебе · Ко Дню матери</title>
+<style>
+:root{--paper:#efebe1;--ink:#282821;--olive:#61683b;--rust:#a34b27;--line:#b5ae93}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif}body:before{content:"";position:fixed;inset:0;z-index:8;pointer-events:none;opacity:.27;background:url('grain.svg') repeat;mix-blend-mode:multiply}
+main{width:min(100%,1380px);margin:auto;position:relative;isolation:isolate}.thread{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:-1}
+.chapter{position:relative;min-height:80svh;display:grid;align-content:center;padding:75px max(7%,22px);scroll-margin-top:2rem}
+.cover{min-height:100svh;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;gap:clamp(12px,4vw,60px)}
+.kicker{font-size:.88rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin:0 0 22px;color:var(--olive)}
+h1,h2,p{margin-top:0}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.065em;line-height:.93}
+h1{font-size:clamp(4.5rem,12vw,11rem);margin-bottom:26px}h1 em{font-size:.8em;color:var(--rust);white-space:nowrap}
+p{font-size:clamp(1.06rem,2vw,1.31rem);line-height:1.55;max-width:34ch}
+.action{display:inline-block;width:fit-content;background:var(--olive);color:#fffdf2;border:1px solid var(--olive);padding:13px 19px;text-decoration:none;font:700 1rem Arial,sans-serif;cursor:pointer;box-shadow:3px 3px 0 #33381f32;transition:transform .2s,background .2s}
+.action:hover{background:#424824;transform:translateY(-3px)}:focus-visible{outline:3px solid var(--rust);outline-offset:5px}
+.sampler{margin:0;aspect-ratio:4/5;position:relative;max-width:420px;width:100%;justify-self:center;display:grid;place-items:center;transform:rotate(6deg);background:repeating-linear-gradient(0deg,#ffffff10 0 1px,#00000009 1px 3px),repeating-linear-gradient(90deg,#ffffff12 0 1px,transparent 1px 3px),#bbc19a;border:10px solid #e1d7bb;box-shadow:12px 16px 0 #44452b26,0 5px 30px #34352436}
+.sampler:before{position:absolute;inset:7%;content:"";border:1px dashed #434d35}.sampler:after{position:absolute;content:"";width:36%;height:9%;background:#c77e42a0;top:-7%;left:34%;transform:rotate(-11deg);clip-path:polygon(1% 0,100% 7%,97% 100%,0 92%)}
+.sampler img{width:92%;height:80%;object-fit:contain;filter:drop-shadow(3px 6px 4px #3537203b)}.sampler figcaption{position:absolute;bottom:8%;font:italic clamp(.95rem,2vw,1.4rem) Georgia,serif;color:#444d34;letter-spacing:.03em}
+.paper{max-width:515px;width:100%;position:relative;padding:clamp(25px,6vw,64px);background:#faf5e7;box-shadow:9px 12px 0 #4f4a3220,0 6px 30px #4f4a3225;transform:rotate(-3deg);border:1px solid #ddd2b7}
+.paper:before{content:"";position:absolute;top:-12px;left:35%;width:28%;height:25px;transform:rotate(6deg);background:#c78e4e91}.right .paper{justify-self:end;transform:rotate(3deg);background:#e1e3ca}.paper h2{font-size:clamp(2.8rem,7vw,6.1rem);margin-bottom:22px}.paper p:last-child{margin-bottom:0}.signature{font:italic 1.6rem Georgia,serif;color:var(--rust)}
+.anchor{position:absolute;width:0;height:0;pointer-events:none}.cover .anchor{left:70%;top:68%}.chapter:not(.cover) .anchor{left:55%;top:45%}.right .anchor{left:39%;top:42%}.final .anchor{left:50%;top:26%}
+.final{min-height:95svh;justify-items:center;text-align:center}.final .paper{transform:rotate(-1deg);text-align:center}.final p{margin-inline:auto}
+.flower{width:min(200px,75%);height:auto;display:block;margin:12px auto;overflow:visible}.flower path{stroke-dasharray:300;stroke-dashoffset:300}.flower.grow path{animation:embroider 1.15s ease-out forwards}.flower.grow path:nth-child(2){animation-delay:.2s}.flower.grow path:nth-child(3){animation-delay:.38s}@keyframes embroider{to{stroke-dashoffset:0}}
+#gift[hidden]{display:none}.restart{display:block;margin-top:26px;color:var(--olive);font-weight:700;text-underline-offset:4px}
+@media(max-width:680px){.cover{grid-template-columns:1fr;align-content:center;gap:30px}.chapter{padding:75px 28px;min-height:73svh}.cover{min-height:100svh;padding-block:44px}.sampler{width:min(72%,250px);margin:0 auto}.cover .anchor{left:52%;top:77%}.chapter:not(.cover) .anchor{top:17%;left:14%}.chapter.right .anchor{left:85%}.chapter.final .anchor{left:50%;top:13%}.paper{width:95%}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.plush{position:absolute;z-index:-1;margin:0;width:clamp(160px,27vw,360px);right:9%;top:24%;transform:rotate(8deg);pointer-events:none}
+.plush img{display:block;width:100%;height:auto;filter:drop-shadow(6px 10px 10px #4f4a3242)}
+.right .plush{right:auto;left:9%;transform:rotate(-10deg)}
+@media(max-width:680px){.chapter:has(.plush){padding-bottom:170px}.plush{width:155px;top:auto;bottom:18px;right:12%}.right .plush{left:12%}}
+.chapter.stars-chapter{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:clamp(20px,5vw,70px)}
+.stars-chapter .plush{position:relative;inset:auto;z-index:auto;justify-self:center;width:min(100%,360px)}
+@media(max-width:680px){.chapter.stars-chapter{grid-template-columns:1fr;padding-bottom:70px;gap:18px}.stars-chapter .plush{width:min(57%,220px);justify-self:end;margin-right:7%}}
+@media(prefers-reduced-motion:reduce){.flower path{stroke-dashoffset:0}}
+.chapter.bear-chapter{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:center;gap:clamp(20px,5vw,70px)}
+.bear-chapter .plush{position:relative;inset:auto;z-index:auto;grid-row:1;grid-column:1;justify-self:center;width:min(100%,330px)}
+.bear-chapter .paper{grid-row:1;grid-column:2}
+@media(max-width:680px){.chapter.bear-chapter{grid-template-columns:1fr;padding-bottom:70px;gap:24px}.bear-chapter .paper{grid-column:1}.bear-chapter .plush{grid-row:2;width:min(55%,205px);justify-self:start;margin-left:6%}}
+.cover{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;gap:0;padding-block:clamp(42px,8vw,104px);overflow:clip}
+.cover-heading{position:relative;z-index:1;width:100%}
+.anniversary{font-size:clamp(2.25rem,5vw,5.1rem);line-height:1;margin:0}
+.anniversary span{display:block;margin-left:clamp(0px,4vw,60px)}
+.anniversary em{display:block;width:100%;text-align:center;font-size:clamp(4rem,15vw,14rem);line-height:.95;letter-spacing:-.09em}
+.cover .sampler{justify-self:end;width:clamp(180px,29vw,395px);margin:clamp(-16px,-1.3vw,-6px) 5% 0 0}
+.cover .anchor{left:67%;top:77%}
+@media(max-width:680px){.cover{padding-inline:18px}.anniversary span{margin-left:4%}.anniversary em{font-size:clamp(3.75rem,17vw,7rem)}.cover .sampler{width:min(63%,270px);margin:21px 7% 0 0}.cover .anchor{left:65%;top:79%}}
+@media(prefers-reduced-motion:no-preference){
+  .reveal-in{animation:card-arrival 1.35s cubic-bezier(.22,1,.36,1)}
+  :is(.sampler,.plush).reveal-in{animation-duration:1.55s}
+  @keyframes card-arrival{
+    from{opacity:.25;translate:0 20px}
+    to{opacity:1;translate:0 0}
+  }
+}
+</style>
+</head>
+<body>
+<main id="top">
+<svg class="thread" aria-hidden="true">
+<defs><mask id="reveal" maskUnits="userSpaceOnUse" x="0" y="0"><path id="mask-line" fill="none" stroke="white" stroke-width="9"/></mask></defs>
+<path id="trail" fill="none" stroke="#968962" stroke-opacity=".46" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+<path id="stitches" fill="none" stroke="#a34b27" stroke-width="3.6" stroke-dasharray="7 5" stroke-linecap="round" mask="url(#reveal)"/>
+<g id="needle" visibility="hidden"><path d="M-16 0H8L13 0" stroke="#393a30" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="-12" cy="0" rx="2.2" ry=".7" fill="#f7eed6"/></g>
+</svg>
+<header class="chapter cover">
+<div class="cover-heading"><p class="kicker">Ко Дню матери</p><h1 class="anniversary"><span>Ты мама уже</span> <em>22 года!</em></h1></div>
+<figure class="sampler">
+<img src="cloth-dolls-22.png" width="720" height="720" alt="" fetchpriority="high">
+<figcaption>Для мамы, с любовью</figcaption>
+</figure>
+<span class="anchor"></span>
+</header>
+<section class="chapter" id="thanks"><span class="anchor"></span><article class="paper"><h2>Мам, ты на 5+</h2><p>Быть мамой сложно. Иногда сил почти нет, а забот всё равно полно. И знаешь что? Ты справляешься на пять с плюсом.</p></article></section>
+<section class="chapter right bear-chapter"><span class="anchor"></span><article class="paper"><h2>Люби себя</h2><p>Желаю тебе столько же нежности к себе, сколько ты даришь другим. Береги себя. Отдыхай, когда устала, и оставляй время на то, что радует именно тебя.</p></article><figure class="plush" aria-hidden="true"><img src="quilt-bear-clean.png" width="600" height="600" alt=""></figure></section>
+<section class="chapter stars-chapter"><span class="anchor"></span><article class="paper"><h2>Сияй, мам</h2><p>Пусть у тебя почаще горят глаза. От любимого дела, от новой мечты или от самого обычного дня, который ты прожила так, как тебе хотелось.</p></article><figure class="plush" aria-hidden="true"><img src="cloth-stars.png" width="600" height="600" alt=""></figure></section>
+<section class="chapter final"><span class="anchor"></span><article class="paper">
+<h2>С Днём<br>матери!</h2><p>таптыыбын куускж куускэ</p><p class="signature">Амалия</p>
+<button class="action" type="button" id="finish" aria-expanded="false" aria-controls="gift">Сделать последний стежок</button>
+<div id="gift" tabindex="-1" aria-label="Вышитый букет" hidden>
+<svg class="flower" viewBox="0 0 180 146" aria-hidden="true" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#617347" d="M90 132Q100 87 89 59M94 110Q69 104 58 68M96 106Q122 96 130 64M92 116Q69 118 67 99Q85 98 92 116M97 100Q102 83 120 84Q119 97 97 100"/>
+<path stroke="#a34b27" d="M90 59C63 65 61 42 75 40C63 21 84 16 89 31C93 14 116 24 106 38C127 42 114 64 101 54Q97 63 90 59Z"/>
+<path stroke="#ac722f" d="M58 69C39 73 35 55 47 54C41 40 61 35 63 49C79 43 81 64 67 64Q64 72 58 69ZM128 66C112 68 106 53 118 48C115 33 135 33 138 47C152 42 155 63 140 63Q135 71 128 66Z"/>
+</svg>
+
+</div>
+<a class="restart" href="#top">К началу открытки</a>
+</article></section>
+</main>
+<script>
+const main = document.querySelector('main');
+const svg = document.querySelector('.thread');
+const trail = document.querySelector('#trail');
+const stitches = document.querySelector('#stitches');
+const mask = document.querySelector('#reveal');
+const maskLine = document.querySelector('#mask-line');
+const needle = document.querySelector('#needle');
+const anchors = [...document.querySelectorAll('.anchor')];
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let length = 0;
+let start = 0;
+let end = 0;
+let frame = 0;
+function draw() {
+  frame = 0;
+  if (!length) return;
+  const progress = Math.max(0, Math.min(1, (window.scrollY - start) / (end - start)));
+  const position = reducedMotion.matches ? length : length * progress;
+  maskLine.style.strokeDashoffset = String(length - position);
+  const point = trail.getPointAtLength(position);
+  const before = trail.getPointAtLength(Math.max(0, position - 2));
+  const after = trail.getPointAtLength(Math.min(length, position + 2));
+  const angle = Math.atan2(after.y - before.y, after.x - before.x) * 180 / Math.PI;
+  needle.setAttribute('transform', 'translate(' + point.x + ' ' + point.y + ') rotate(' + angle + ')');
+  needle.setAttribute('visibility', reducedMotion.matches ? 'hidden' : 'visible');
+}
+function measure() {
+  const bounds = main.getBoundingClientRect();
+  const width = main.clientWidth;
+  const height = main.offsetHeight;
+  const points = anchors.map(anchor => {
+    const rect = anchor.getBoundingClientRect();
+    return {x:rect.left - bounds.left,y:rect.top - bounds.top};
+  });
+  const [first, ...rest] = points;
+  const path = rest.reduce((result, next, index) => {
+    const previous = points[index];
+    const bend = width * (index % 2 || (width <= 680 && index === 2) ? .88 : .12);
+    const distance = next.y - previous.y;
+    return result + ' C ' + bend + ' ' + (previous.y + distance * .14) + ' ' + bend + ' ' + (next.y - distance * .28) + ' ' + next.x + ' ' + next.y;
+  }, 'M ' + first.x + ' ' + first.y);
+  svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height);
+  mask.setAttribute('width',width);
+  mask.setAttribute('height',height);
+  for (const line of [trail, stitches, maskLine]) line.setAttribute('d',path);
+  length = trail.getTotalLength();
+  maskLine.style.strokeDasharray = length + ' ' + length;
+  start = Math.max(0, first.y - window.innerHeight * .75);
+  end = Math.max(start + 1, points.at(-1).y - window.innerHeight * .5);
+  draw();
+}
+new ResizeObserver(measure).observe(main);
+window.addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(draw); }, {passive:true});
+window.addEventListener('resize', measure);
+reducedMotion.addEventListener('change', draw);
+document.querySelector('.restart').addEventListener('click', () => {
+  const finish = document.querySelector('#finish');
+  const gift = document.querySelector('#gift');
+  finish.disabled = false;
+  finish.setAttribute('aria-expanded','false');
+  gift.hidden = true;
+  gift.querySelector('.flower').classList.remove('grow');
+});
+document.querySelector('#finish').addEventListener('click', event => {
+  event.currentTarget.setAttribute('aria-expanded','true');
+  event.currentTarget.disabled = true;
+  const gift = document.querySelector('#gift');
+  gift.hidden = false;
+  gift.querySelector('.flower').classList.add('grow');
+  gift.focus();
+});
+measure();
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  const items = document.querySelectorAll('.cover-heading, .sampler, .paper, .plush');
+  const reveal = new IntersectionObserver(entries => {
+    for (const {target, isIntersecting} of entries) {
+      if (!isIntersecting) continue;
+      target.classList.add('reveal-in');
+      reveal.unobserve(target);
+    }
+  }, {threshold:0.15});
+  for (const item of items) reveal.observe(item);
+}
+</script>
+</body>
+</html>
